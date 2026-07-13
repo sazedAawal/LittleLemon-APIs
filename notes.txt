@@ -1,0 +1,26 @@
+# SuperUser
+username: suser
+email: suser@email.com
+password: 123
+token: 6c3be500c6e93ee8089da8f5b62a065d8c42b4d1
+
+# User & Manager
+username: Adrian
+email: adrian@email.com
+password: password1234@
+token: f7fd1a7ca62096f74a752f38f16b762653bd7218
+
+# User & Delivery Crew
+username: Elon
+email: elon@email.com
+password: password1234@
+delivery_crew_id: 4
+token: 37116854d9cb3a6829de0218c986c9277860a2f3
+
+# User (Customer)
+username: Jill
+email: jill@email.com
+password: password1234@
+token: e2d90709fabe7b1e692c0609ecaa21fb3d8d5e6e
+
+
